@@ -1,0 +1,108 @@
+import { heroImages, lookbookImages } from "@/lib/images";
+import type { Collection } from "@/lib/types";
+
+export const collections: Collection[] = [
+  {
+    slug: "new-arrivals",
+    name: "New Arrivals",
+    tagline: "Just Landed",
+    description: "The latest pieces to hit the floor, fresh from our designers.",
+    image: heroImages[0],
+    heroImage: heroImages[0],
+    featured: true,
+  },
+  {
+    slug: "best-sellers",
+    name: "Best Sellers",
+    tagline: "Fan Favorites",
+    description: "The pieces our clients can't stop wearing, on repeat.",
+    image: heroImages[1],
+    heroImage: heroImages[1],
+    featured: true,
+  },
+  {
+    slug: "luxury-dresses",
+    name: "Luxury Dresses",
+    tagline: "Signature Silhouettes",
+    description: "Refined dresses crafted for the confident, modern woman.",
+    image: lookbookImages[0],
+    heroImage: lookbookImages[0],
+    featured: true,
+  },
+  {
+    slug: "evening-wear",
+    name: "Evening Wear",
+    tagline: "After Dark",
+    description: "Show-stopping gowns and cocktail pieces for unforgettable nights.",
+    image: lookbookImages[1],
+    heroImage: lookbookImages[1],
+    featured: true,
+  },
+  {
+    slug: "casual-chic",
+    name: "Casual Chic",
+    tagline: "Everyday Elevated",
+    description: "Effortless daywear that never compromises on style.",
+    image: lookbookImages[2],
+    heroImage: lookbookImages[2],
+    featured: false,
+  },
+  {
+    slug: "accessories",
+    name: "Accessories",
+    tagline: "The Finishing Touch",
+    description: "Curated accents to complete every ensemble.",
+    image: lookbookImages[3],
+    heroImage: lookbookImages[3],
+    featured: false,
+  },
+  {
+    slug: "shoes",
+    name: "Shoes",
+    tagline: "Step Into Glamour",
+    description: "From day heels to evening stilettos.",
+    image: lookbookImages[4],
+    heroImage: lookbookImages[4],
+    featured: false,
+  },
+  {
+    slug: "handbags",
+    name: "Handbags",
+    tagline: "Carry the Look",
+    description: "Investment bags that anchor every outfit.",
+    image: lookbookImages[5],
+    heroImage: lookbookImages[5],
+    featured: false,
+  },
+  {
+    slug: "jewelry",
+    name: "Jewelry",
+    tagline: "Layer & Shine",
+    description: "Fine details that make the outfit unforgettable.",
+    image: lookbookImages[6],
+    heroImage: lookbookImages[6],
+    featured: false,
+  },
+  {
+    slug: "seasonal-2026",
+    name: "Summer 2026 Collection",
+    tagline: "Seasonal Edit",
+    description: "Our latest seasonal campaign, curated for warm-weather glamour.",
+    image: lookbookImages[7],
+    heroImage: lookbookImages[7],
+    featured: true,
+  },
+  {
+    slug: "sale",
+    name: "Sale",
+    tagline: "Final Reductions",
+    description: "Luxury favorites at exceptional prices, while they last.",
+    image: lookbookImages[8],
+    heroImage: lookbookImages[8],
+    featured: false,
+  },
+];
+
+export function getCollection(slug: string) {
+  return collections.find((c) => c.slug === slug);
+}
